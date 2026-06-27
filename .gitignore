@@ -1,0 +1,9 @@
+node_modules/
+roots.json
+chain/deployment.json
+chain/node_modules/
+chain/artifacts/
+chain/cache/
+*.log
+.env
+chain/.env

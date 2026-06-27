@@ -1,0 +1,24 @@
+{
+  "name": "zk-subs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Privacy-preserving subscription/access layer using ZK set-membership (Semaphore) + epoch-based state transitions",
+  "scripts": {
+    "demo": "node demo.js",
+    "relayer": "node src/relayer-server.js",
+    "gateway": "node src/gateway-server.js",
+    "client": "node src/client.js"
+  },
+  "dependencies": {
+    "@semaphore-protocol/group": "4.0.3",
+    "@semaphore-protocol/identity": "4.0.3",
+    "@semaphore-protocol/proof": "4.0.3",
+    "ethers": "6.13.4",
+    "express": "4.21.2",
+    "jsonwebtoken": "9.0.2"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
